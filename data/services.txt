@@ -1,0 +1,7 @@
+SVC001|Oil Change|Full engine oil replacement|80.00|Maintenance
+SVC002|Tyre Rotation|Rotate all 4 tyres|50.00|Maintenance
+SVC003|Brake Inspection|Check and adjust brakes|70.00|Inspection
+SVC004|Engine Tune-Up|Full engine diagnostic and tune|200.0|Repair
+SVC005|AC Service|Air conditioning check and regas|150.00|Maintenance
+SVC006|Door Repair|(repair)|2000.0|Repair
+SVC007|rim changing|Car RimChanging|2000.0|Repair

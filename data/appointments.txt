@@ -1,0 +1,8 @@
+APT001|C001|Sai Myo Lin Naing|T001|Lin Khant|Oil Change|Minor|1|2026-05-27|12:16|COMPLETED|QWE534|Porsche 911 GT 3RS|Parts: new oil|80.0
+APT002|C001|Sai Myo Lin Naing|T001|Lin Khant|rim changing|Minor|1|2026-05-28|05:36|COMPLETED|QWE534|Porsche 911 GT 3RS|Parts: new rim|2000.0
+APT003|C001|Sai Myo Lin Naing|T001|Lin Khant|Brake Inspection|Minor|1|2026-05-28|05:37|COMPLETED|QWE121|Toyota Probox 2022|Parts: new brake|70.0
+APT004|C001|Sai Myo Lin Naing|T001|Lin Khant|Engine Tune-Up|Minor|1|2026-05-28|05:56|COMPLETED|QWE534|Porsche 911 GT 3RS|Parts: new oil|200.0
+APT005|C001|Sai Myo Lin Naing|T001|Lin Khant|AC Service|Minor|1|2026-05-29|12:12|COMPLETED|QWE534|Porsche 911 GT 3RS|Parts: air con vent|150.0
+APT006|C001|Sai Myo Lin Naing|T001|Lin Khant|Oil Change|Minor|1|2026-05-29|15:16|COMPLETED|QWE534|Porsche 911 GT 3RS|Parts: new oil|80.0
+APT007|C001|Sai Myo Lin Naing|T001|Lin Khant|Engine Tune-Up|Minor|1|2026-05-29|14:22|COMPLETED|QWE534|Porsche 911 GT 3RS|Parts: new engine oil|200.0
+APT008|C001|Sai Myo Lin Naing|T001|Lin Khant|Tyre Rotation|Minor|1|2026-05-29|11:27|COMPLETED|QWE534|Porsche 911 GT 3RS|Parts: new tyre needed<<BR>><<BR>>all tires are used|50.0
